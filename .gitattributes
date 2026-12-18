@@ -1,0 +1,7 @@
+* text=auto
+*.md text eol=lf
+*.mjs text eol=lf
+*.json text eol=lf
+*.luau text eol=lf
+*.rbxl binary
+*.rbxm binary

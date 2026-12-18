@@ -1,0 +1,16 @@
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+node_modules/
+build/
+coverage/
+*.rbxl.lock
+*.rbxlx.lock
+*.rbxl.autosave
+knowledge/.obsidian/*
+!knowledge/.obsidian/app.json
+knowledge/.trash/
+.DS_Store
+Thumbs.db
