@@ -2,7 +2,7 @@
 
 [[Dashboard]] · [[Zugriffe]]
 
-Phase 0 ist abgeschlossen. Phase 1 umfasst Recherche und vorläufige Konzeptstudien. Die folgenden Phasen bleiben ohne Terminbindung. Stand und offene Fragen stehen in [[Executive Summary]] und [[Research Gap Analysis]].
+Phase 0 und die erste Recherche sind dokumentiert. Phase 2 konkretisiert das [[Master Game Design Document]]. Die folgenden Phasen bleiben ohne Terminbindung. Forschungsstand und offene Fragen stehen in [[Executive Summary]] und [[Research Gap Analysis]].
 
 | Phase | Verantwortung | Abschlusskriterium |
 | --- | --- | --- |
@@ -16,4 +16,4 @@ Phase 0 ist abgeschlossen. Phase 1 umfasst Recherche und vorläufige Konzeptstud
 
 ## Nächste Entscheidung
 
-Vor Phase 2 Zielgruppe und Umfang abstimmen sowie die menschliche Fachprüfung von Titel, Namen und Bildsprache organisieren.
+Vor der Umsetzung Zielgruppe und Umfang aus [[Executive Summary Phase 2]] bestätigen sowie die menschliche Fachprüfung von Titel, Namen und Bildsprache organisieren. Prioritäten und Abnahmebedingungen stehen in [[Production Roadmap]].

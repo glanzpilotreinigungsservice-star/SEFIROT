@@ -1,9 +1,26 @@
 ---
 tags: [sefirot, dashboard]
-phase: 1
+phase: 2
 stand: 2026-12-18
 ---
 # SEFIROT – Realms of Eternity
+
+**Phase 2 · Spielkonzept** · [[Executive Summary Phase 2]] · [[Master Game Design Document]]
+
+## Design und Produktion
+
+| Bereich | Entwurf | Ergänzung |
+| --- | --- | --- |
+| Erstes Spielziel | [[Vertical Slice Specification]] | [[Spielverlauf]] |
+| Kampf | [[Combat Design Document]] | [[Realm System Design Document]] |
+| Figuren | [[Character Design Bible]] | [[Skill Tree Design Document]] · [[Figurenbögen]] |
+| Reise | [[World Design Bible]] | [[Narrative Design Document]] |
+| Gestaltung | [[Art Direction Bible]] | [[Audio Design Document]] |
+| Bedienung | [[UI UX Design Document]] | [[Performance Requirements]] |
+| Zusammenspiel | [[Multiplayer Design Document]] | [[Economy Design Document]] |
+| Architektur | [[Technical Design Document]] | [[Security Architecture]] · [[Studio MCP Inventar]] |
+| Abnahme | [[Testing Strategy]] | [[Risk Register]] |
+| Prioritäten | [[Production Roadmap]] | [[Roadmap]] |
 
 **Phase 1 · Forschung** · [[Executive Summary]] · [[Research Gap Analysis]]
 
