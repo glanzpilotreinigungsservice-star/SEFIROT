@@ -2,7 +2,7 @@
 
 [[Dashboard]] · [[Zugriffe]]
 
-Die Reihenfolge ist ein Vorschlag ohne Terminbindung. Die aktuelle Beauftragung endet bei Phase 0.
+Phase 0 ist abgeschlossen. Phase 1 umfasst Recherche und vorläufige Konzeptstudien. Die folgenden Phasen bleiben ohne Terminbindung. Stand und offene Fragen stehen in [[Executive Summary]] und [[Research Gap Analysis]].
 
 | Phase | Verantwortung | Abschlusskriterium |
 | --- | --- | --- |
@@ -16,4 +16,4 @@ Die Reihenfolge ist ein Vorschlag ohne Terminbindung. Die aktuelle Beauftragung 
 
 ## Nächste Entscheidung
 
-Vor Phase 1 den Rechercheumfang und die Zuständigkeit für fachliche Rückfragen abstimmen.
+Vor Phase 2 Zielgruppe und Umfang abstimmen sowie die menschliche Fachprüfung von Titel, Namen und Bildsprache organisieren.

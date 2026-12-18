@@ -1,0 +1,38 @@
+---
+tags: [recherche, quellen]
+stand: 2026-12-18
+status: in Prüfung
+---
+# Kontextquellen
+
+[[Historical Research Report]] · [[Cultural Integrity Report]]
+
+Gezielte Websuche in Museumskatalogen, Gedenkstätten, Denkmalinventaren, amtlichen Rechtsportalen und Roblox-Dokumentation. Auswertung relevanter Webpassagen, teils nur indexierter Auszüge, keine Volltextstudie. Hoch gilt für den beschriebenen Gegenstand, mittel für Einzelperspektiven oder Ankündigungen. o. D. bedeutet kein verifiziertes Seitendatum. Bei Lexika gilt die letzte Bearbeitung. Veranstaltungsdaten sind gekennzeichnet.
+
+| ID | Titel und URL | Autor oder Institution | Datum | Typ | Befund | Relevanz | Vertrauen | Abruf |
+|---|---|---|---|---|---|---|---|---|
+| H01 | [The Synagogue at Dura-Europos](https://smarthistory.org/synagogue-dura-europos/) | Karen Stern, Smarthistory | o. D. | Kunstgeschichte | Bemalte Synagoge des 3. Jh. in Syrien, außergewöhnlicher Erhalt | Bildprogramme ortsbezogen prüfen | hoch | 2026-12-18 |
+| H02 | [ShUM Sites of Speyer, Worms and Mainz](https://whc.unesco.org/en/list/1636) | UNESCO WHC | 2021 Aufnahme | Denkmalinventar | Speyer verbindet Hof, Synagoge, Schulreste und Mikwe | Wegebeziehungen statt Kulissenkopie | hoch | 2026-12-18 |
+| H03 | [Jews and the Decorative Arts in Early Modern Italy](https://www.metmuseum.org/de/essays/jewish-decorative-arts-early-modern-italy) | Abigail Rapoport, Met | 2020-05-01 | Fachessay | Italienische, sefardische und aschkenasische Gemeinschaften, Aufträge auch an christliche Werkstätten | Kontakt über Handwerk erzählen | hoch | 2026-12-18 |
+| H04 | [Celebrating Shavuot and the Art of the Torah](https://www.metmuseum.org/de/perspectives/shavuot-art-torah) | Abigail Rapoport, Met | 2019-06-07 | Objektstudie | Krone und Aufsätze aus Padua schmücken die Torarolle | Funktion vor Form klären | hoch | 2026-12-18 |
+| H05 | [Jüdische Geschichte und Gegenwart in Deutschland](https://www.jmberlin.de/pressemitteilung-vom-23-juni-2020) | Jüdisches Museum Berlin (JMB) | 2020-06-23 | Ausstellungsankündigung | Aschkenas, Emanzipation und Beziehungen zur Umgebung | Periodisierung, keine Detailchronik | mittel | 2026-12-18 |
+| H06 | [Jewish Life in Europe Before the Holocaust](https://encyclopedia.ushmm.org/content/en/article/jewish-life-in-europe-before-the-holocaust) | USHMM | 2025-09-24 | Fachlexikon | Unterschiedliche Lebensweisen in Europa vor der Schoa | Alltag neben Verfolgung berücksichtigen | hoch | 2026-12-18 |
+| H07 | [Russen Juden Deutsche](https://www.jmberlin.de/ausstellung-russen-juden-deutsche) | JMB, Fotos Michael Kerstgens | 2012 Ausstellung | Fotodokumentation | Russischsprachige Zuwanderung, Fotografien seit 1992 | Gegenwart und Generationen sichtbar machen | mittel | 2026-12-18 |
+| H08 | [Dress Codes](https://www.imj.org.il/en/exhibitions/dress-codes) | Efrat Assaf Shapira, Israel Museum | 2014-03-11 Eröffnung | Textilausstellung | Alltags- und Festkleidung aus verschiedenen Regionen im 19. und 20. Jh. | Kleidersprache nach Anlass variieren | hoch | 2026-12-18 |
+| H09 | [Jewish Women's Dresses](https://www.imj.org.il/en/exhibitions/jewish-womens-dresses) | Efrat Assaf-Shapira und Daisy Raccah Djivre, Israel Museum | 2012-05-22 Eröffnung | Textilausstellung | Kleider aus Ioannina, erste Hälfte 19. Jh. unter Vorbehalt | Keine exakte Datierung behaupten | hoch | 2026-12-18 |
+| H10 | [Kippa](https://www.jmberlin.de/thema-kippa) | JMB | o. D. | Museumsglossar | Kopfbedeckung u. a. bei Gebet und Studium | Kein Klassenabzeichen | hoch | 2026-12-18 |
+| H11 | [Heimische Stube am Ruhetag](https://www.jmberlin.de/objekt-jankel-adler-sabbat) | JMB | o. D. | Werkkommentar | Jankel Adler zeigt eine häusliche Ruhephase am Schabbat | Perspektive eines Künstlers | hoch | 2026-12-18 |
+| H12 | [Vor dem Spiegel](https://dikla.jmberlin.de/de/impuls/vor-dem-spiegel/) | JMB di.kla | o. D. | Objektvermittlung | Davidstern als Zeichen selbst gewählter Sichtbarkeit an einer Kette | Keine Zielmarkierung | mittel | 2026-12-18 |
+| H13 | [An Antisemitic Conspiracy: The Protocols of the Elders of Zion](https://encyclopedia.ushmm.org/content/en/article/protocols-of-the-elders-of-zion) | USHMM | 2026-04-23 | Fachlexikon | Gefälschte Verschwörungserzählung über angebliche jüdische Weltmacht | Geheimbundmotive prüfen | hoch | 2026-12-18 |
+| H14 | [Blood Libel: History and Impact](https://encyclopedia.ushmm.org/content/en/article/blood-libel) | USHMM | 2026-11-04 | Fachlexikon | Geschichte der antisemitischen Ritualmordlüge | Keine Opferressourcen | hoch | 2026-12-18 |
+| H15 | [Kai Wegner entzündet Chanukka-Licht im Roten Rathaus](https://www.berlin.de/rbmskzl/aktuelles/pressemitteilungen/2026/pressemitteilung.1747910.php) | Land Berlin, Presse- und Informationsamt | 2026-12-04 | Ankündigung | Nennt Yehuda Teichtal als Rabbiner der Jüdischen Gemeinde Chabad Berlin | Nur öffentliche Rolle belegt | mittel | 2026-12-18 |
+| H16 | [§ 22 KunstUrhG](https://www.gesetze-im-internet.de/kunsturhg/__22.html?ec1313ec_page=3) | Bundesgesetzgeber DE | o. D. | Gesetzestext | Einwilligung für Verbreitung und öffentliche Zurschaustellung von Bildnissen als Grundregel | Reale Vorbilder trennen | hoch | 2026-12-18 |
+| H17 | [§ 23 KunstUrhG](https://www.gesetze-im-internet.de/kunsturhg/__23.html) | Bundesgesetzgeber DE | o. D. | Gesetzestext | Ausnahmen mit Grenze berechtigter Interessen | Öffentliche Rolle allein genügt nicht | hoch | 2026-12-18 |
+| H18 | [§ 2 UrhG](https://www.gesetze-im-internet.de/urhg/__2.html) | Bundesgesetzgeber DE | o. D. | Gesetzestext | Persönliche geistige Schöpfungen, u. a. Sprachwerke und Kunst | Ausdrucksformen prüfen | hoch | 2026-12-18 |
+| H19 | [§ 23 UrhG](https://www.gesetze-im-internet.de/urhg/__23.html) | Bundesgesetzgeber DE | o. D. | Gesetzestext | Zustimmung bei Veröffentlichung oder Verwertung von Bearbeitungen, hinreichender Abstand relevant | Konkrete Ausgestaltung vergleichen | hoch | 2026-12-18 |
+| H20 | [§ 31 UrhG](https://www.gesetze-im-internet.de/urhg/__31.html) | Bundesgesetzgeber DE | o. D. | Gesetzestext | Nutzungsrechte können räumlich, zeitlich und inhaltlich begrenzt sein | Lizenzumfang dokumentieren | hoch | 2026-12-18 |
+| H21 | [Roblox Community Standards](https://about.roblox.com/community-standards) | Roblox | o. D. | Plattformdokument | Religion und Zugehörigkeit von Antidiskriminierungsregeln erfasst | Auch Benennungen und Werbung prüfen | hoch | 2026-12-18 |
+| H22 | [Content ratings](https://create.roblox.com/docs/production/promotion/content-ratings) | Roblox | o. D. | Plattformdokument | Gewalthäufigkeit, Intensität und Blutdarstellung beeinflussen Einstufung | Fragebogen am fertigen Inhalt prüfen | hoch | 2026-12-18 |
+| H23 | [Roblox Terms of Use](https://en.help.roblox.com/hc/en-us/articles/115004647846-Roblox-Terms-of-Use) | Roblox | 2026-11-01 gültig ab | Plattformdokument | Creator Terms beschränken Kopie und Änderung fremder UGC | Schriftliche Erlaubnis oder ausdrückliche Store-Freigabe belegen | hoch | 2026-12-18 |
+| H24 | [Creator Store Terms](https://en.help.roblox.com/hc/en-us/articles/21308223046932-Creator-Store-Terms) | Roblox | o. D. | Plattformdokument | Roblox vermittelt Transaktion zwischen Anbietenden und Erwerbenden | Anbieter und Bedingungen dokumentieren | hoch | 2026-12-18 |
+| H25 | [Roblox Terms of Use for the European Economic Area, the United Kingdom and Switzerland](https://en.help.roblox.com/hc/en-us/articles/52986395990932-Roblox-Terms-of-Use-for-the-European-Economic-Area-the-United-Kingdom-and-Switzerland) | Roblox | 2026-11-01 gültig ab | Plattformdokument | Auch die regionale Fassung beschränkt Kopie und Änderung fremder UGC | Vertragsregion des Accounts bestätigen | hoch | 2026-12-18 |

@@ -1,6 +1,28 @@
-# SEFIROT
+---
+tags: [sefirot, dashboard]
+phase: 1
+stand: 2026-12-18
+---
+# SEFIROT – Realms of Eternity
 
-**Phase 0 · Projektinfrastruktur**
+**Phase 1 · Forschung** · [[Executive Summary]] · [[Research Gap Analysis]]
+
+## Forschungsberichte
+
+| Bereich | Einstieg | Vertiefung |
+| --- | --- | --- |
+| Wissenschaft | [[Scientific Research Report]] | [[Spielverhalten und Evidenz]] |
+| Überlieferung | [[Mythology Research Report]] | [[Textzeugen und Fundstellen]] · [[Fachregister Judaistik]] |
+| Geschichte | [[Historical Research Report]] | [[Kontextquellen]] |
+| Prüfung | [[Cultural Integrity Report]] | [[Kulturprüfung]] |
+| Öffentlichkeit | [[Social Media Intelligence Report]] | [[DevForum Stichprobe]] · [[Fallpaare und Videobefunde]] |
+| Spiele | [[Competitive Analysis Report]] | [[Mechanikenkatalog]] |
+| Figuren | [[Character Concept Bible]] | [[Figurenprofile]] |
+| Entfaltungen | [[Legendary Abilities Bible]] | [[Lesbarkeit und Gegenentscheidung]] |
+| Regionen | [[Worldbuilding Research Report]] | [[Weltgeschichte]] |
+| Machbarkeit | [[Technical Feasibility Report]] | [[Teststrategie]] |
+
+## Projekt
 
 [[Roadmap]] · [[Zugriffe]] · [[Eingang]] · [[Archiv]]
 

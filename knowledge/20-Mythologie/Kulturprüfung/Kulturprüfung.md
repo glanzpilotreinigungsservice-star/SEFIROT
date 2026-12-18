@@ -7,3 +7,5 @@ Erfasse für jeden Eintrag Sensible Bezüge, Rückfragen und dokumentierte Rück
 ## Register
 
 Neue Notizen in diesem Ordner anlegen und hier verlinken.
+
+[[Cultural Integrity Report]]
